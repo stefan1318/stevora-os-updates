@@ -7,6 +7,7 @@ each release. It holds no source code. STEVORA OS installations check it for upd
 Do not install anything from here unless you got STEVORA from its owner.
 Use is covered by the [STEVORA Proprietary License](LICENSE) and the [User Terms](TERMS.md).
 Third-party components keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Privacy: [PRIVACY.md](PRIVACY.md)
 Contact: stephan.georgiev13@gmail.com
 
 ---
