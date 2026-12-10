@@ -8,7 +8,7 @@
 STEVORA работи на вашето оборудване, в дома ви. Ние не управляваме облачна услуга, не държим акаунти и **не получаваме** вашите данни: имена, устройства, стаи, снимки, местоположение, записи, пароли. Системата не изпраща доклади за ползване, здраве или грешки нито към нас, нито към Home Assistant.
 
 ## 2. Какво се пази и къде
-Всичко за дома ви (потребители, настройки, стаи, устройства, история, резервни копия, записът, че сте приели условията) се пази **само на вашето устройство** и в приложенията на вашите телефони. Изтрива се, когато изтриете или преинсталирате системата. Пазете собствено резервно копие извън устройството.
+Всичко за дома ви (потребители, настройки, стаи, устройства, история, резервни копия, записът, че сте приели условията) се пази **само на вашето устройство** и в приложенията на вашите телефони. Изтрива се, когато изтриете системата или нейните данни. Пазете собствено резервно копие извън устройството.
 
 ## 3. С кого системата се свързва сама
 - **GitHub** (`stefan1318/stevora-os-updates`): проверка и изтегляне на ъпдейти на системата. GitHub вижда IP адреса на връзката ви и версията, която искате. Не изпращаме идентификатори на дома.
@@ -49,7 +49,7 @@ Version of 9 December 2026. It covers STEVORA OS (from version 2.0.7), STEVORA f
 STEVORA runs on your own hardware, in your home. We run no cloud service, hold no accounts and **do not receive** your data: names, devices, rooms, photos, location, recordings, passwords. The system sends no usage, health or error reports, neither to us nor to Home Assistant.
 
 ## 2. What is stored and where
-Everything about your home (users, settings, rooms, devices, history, backups, the record that you accepted the terms) is stored **only on your device** and in the apps on your phones. It is deleted when you erase or reinstall the system. Keep your own backup outside the device.
+Everything about your home (users, settings, rooms, devices, history, backups, the record that you accepted the terms) is stored **only on your device** and in the apps on your phones. It is deleted when you erase the system or its data. Keep your own backup outside the device.
 
 ## 3. What the system connects to by itself
 - **GitHub** (`stefan1318/stevora-os-updates`): checking for and downloading system updates. GitHub sees the IP address of the connection and the version requested. We send no home identifiers.
