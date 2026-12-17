@@ -14,6 +14,7 @@ Do not install anything from here unless you received STEVORA from its owner.
 ## What is published here
 - **Releases** (`stevora-os-v…`): update bundles and images of STEVORA OS, published in two
   channels: *stable* and *lab* (early access).
+- **Releases** (`stevora-panel-os-v…`): the same for **STEVORA Panel OS**, the system for hubs with a built-in screen.
 - **`android-latest`**: the latest STEVORA for Android installation file with its version file.
 - This page's documents: license, terms, privacy policy and third-party notices.
 
@@ -56,6 +57,7 @@ Contact: stephan.georgiev13@gmail.com
 ## Какво се публикува тук
 - **Издания** (`stevora-os-v…`): пакети за обновяване и образи на STEVORA OS в два канала:
   *stable* (стабилен) и *lab* (ранен достъп).
+- **Издания** (`stevora-panel-os-v…`): същото за **STEVORA Panel OS**, системата за хъбове с вграден екран.
 - **`android-latest`**: последният инсталационен файл на STEVORA за Android с файл за версията.
 - Документите: лиценз, условия, политика за поверителност и известия за трети страни.
 
