@@ -43,3 +43,14 @@ stephan.georgiev13@gmail.com.
 The STEVORA app target (STEVORA/iOSApp) links only Apple system frameworks and
 SF Symbols, used under Apple's developer terms. The rest of the repository is
 Home Assistant Companion for iOS (Apache-2.0) with its own dependencies.
+
+## STEVORA Cloud (server, planned service)
+The server runs only in STEVORA's own cloud account; nothing of it is installed on your device.
+| Component | License |
+|---|---|
+| Go standard library, golang.org/x/crypto, x/sync, x/text | BSD-3-Clause |
+| AWS SDK for Go v2 and smithy-go | Apache-2.0 |
+| pgx and puddle (PostgreSQL driver) | MIT |
+| PostgreSQL | PostgreSQL License |
+
+External services used by the cloud (their own terms apply; no code of theirs is shipped): Amazon Web Services and Amazon Bedrock, Anthropic Claude models, Stripe.
